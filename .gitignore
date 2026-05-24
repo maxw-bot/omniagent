@@ -1,0 +1,43 @@
+# Dependencies
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+backend/.venv/
+backend/venv/
+
+# Environment (contains API keys)
+.env
+*.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# ChromaDB
+backend/chroma_db/
+
+# RAG uploads
+backend/uploads/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
